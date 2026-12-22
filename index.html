@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Víctor Botella · Portfolio</title>
+<meta name="claude:search" content="Portfolio profesional de un analista OSINT y CTI junior con formación en Criminología. Muestra casos de auditoría con clientes reales anonimizados, informes de inteligencia de amenazas, método de trabajo, herramientas, docencia y contacto. Página web personal con un grafo de investigación verde de estilo Maltego.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#07130d);--ink:light-dark(#0b0b10,#e9f3ee);--mute:light-dark(#4a4f57,#a9bdb3);--green:#00a862;--band:light-dark(#00a862,#0c3b27);--mist:light-dark(#eafaf2,#0d2219);--rule:light-dark(#d9e3de,#1f3a2e);--card:light-dark(#ffffff,#0a1a13)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;letter-spacing:-.02em;line-height:1.08;margin:0}
+h1{font-size:clamp(34px,5.4vw,52px);font-weight:700;text-wrap:balance}
+h2{font-size:clamp(26px,3.4vw,34px);font-weight:700;text-wrap:balance;margin-bottom:10px}
+h3{font-size:20px;font-weight:700}
+a{color:inherit}
+p{margin:0}
+.band{padding-block:clamp(28px,4vw,64px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{font-size:17px;margin-top:16px;max-width:62ch}
+.small{font-size:14px;color:var(--mute)}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 18px;border-radius:8px;font-weight:600;text-decoration:none;border:1.5px solid var(--ink)}
+.btn.main{background:var(--ink);color:var(--bg)}
+.btn:focus-visible,nav a:focus-visible{outline:3px solid var(--green);outline-offset:2px}
+.contact{display:grid;gap:10px;justify-items:start}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}
+@media(max-width:700px){.two{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@keyframes pulse{0%,100%{opacity:.25}50%{opacity:.7}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule)}
+nav .wrap{display:flex;flex-wrap:wrap;gap:6px 22px;align-items:center;padding:12px max(5vw,16px)}
+nav b{font-family:"Space Grotesk",sans-serif;margin-right:auto}
+nav a{text-decoration:none;color:var(--mute);font-size:15px;padding:6px 0}
+nav a:hover{color:var(--ink)}
+@media(max-width:480px){nav b{width:100%}}
+</style>
+<nav><div class="wrap"><b>Víctor Botella Martínez</b><a href="#casos">Casos</a><a href="#metodo">Método</a><a href="#docencia">Docencia</a><a href="#herramientas">Herramientas</a><a href="#contacto">Contacto</a></div></nav>
+
+<style>
+.top{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:32px;align-items:end}
+.role{font-size:20px;color:var(--mute);margin-top:12px}
+@media(max-width:700px){.top{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="band"><div class="wrap top">
+  <div>
+    <h1>Investigo cómo piensa quien ataca a las personas.</h1>
+    <p class="role">Analista OSINT / CTI junior · Criminólogo</p>
+    <p class="lead">Llevo años en la primera línea del fraude: desde una recepción de hotel, filtrando phishing y llamadas de suplantación. Ahora lo investigo con método OSINT y CTI, y lo explico con la mirada de la Criminología: motivación, patrón y modus operandi.</p>
+  </div>
+  <div class="contact">
+    <a class="btn main" href="https://www.linkedin.com/in/v%C3%ADctor-botella-mart%C3%ADnez-92b394104">LinkedIn</a>
+    <a class="btn" href="mailto:victorbotella89@gmail.com">victorbotella89@gmail.com</a>
+    <p class="small">Provincia de Alicante · remoto, híbrido o presencial</p>
+  </div>
+</div></header>
+
+<style>
+.graph{background:var(--band);color:#fff}
+.fig{position:relative;min-height:380px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.cap{color:#eafff4;font-size:15px;margin-top:12px;max-width:70ch}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:0;margin-top:22px;border-top:1px solid rgba(255,255,255,.35)}
+.figs div{padding:14px 12px 0 0}
+.figs strong{display:block;font:700 clamp(28px,3.4vw,40px)/1 "Space Grotesk",sans-serif;white-space:nowrap}
+.figs span{font-size:14px;color:#eafff4}
+@media(max-width:700px){.fig{min-height:340px}}
+</style>
+<section class="band graph" aria-label="Mapa de lo que investigo"><div class="wrap">
+  <div class="fig"><svg id="g" role="img" aria-label="Grafo de investigación con Víctor en el centro y sus áreas de análisis alrededor"></svg></div>
+  <p class="cap">Lo que cubro en una investigación, conectado como en un grafo de Maltego: de la persona y la organización expuestas a la amenaza que las aprovecha.</p>
+  <div class="figs">
+    <div><strong>2</strong><span>empresas reales auditadas, con acuerdo firmado</span></div>
+    <div><strong>3</strong><span>auditorías de huella digital a clientes reales</span></div>
+    <div><strong>3</strong><span>alumnos tutorizados en la EPC</span></div>
+    <div><strong>9,6</strong><span>nota en el perfil criminológico de Conti</span></div>
+  </div>
+</div></section>
+
+<style>
+.cases{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:22px}
+.case{background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:22px;display:grid;gap:10px;align-content:start}
+.case.feat{grid-column:1/-1;background:var(--mist);border-color:transparent;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:10px 32px}
+.case.feat .col{display:grid;gap:10px;align-content:start}
+.meta{font-size:14px;color:var(--mute)}
+.case ul{margin:0;padding-left:18px}
+.case li{margin:3px 0}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{font-size:13px;padding:3px 9px;border-radius:99px;background:var(--mist);border:1px solid var(--rule);white-space:nowrap}
+.feat .tags span{background:var(--bg)}
+.grade{font-weight:600;color:var(--green);white-space:nowrap}
+@media(max-width:900px){.case.feat{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.cases{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="casos"><div class="wrap">
+  <h2>Casos: del trabajo con clientes a la inteligencia de amenazas</h2>
+  <p class="lead" style="margin-top:0">Los casos con clientes reales aparecen anonimizados. La confidencialidad forma parte del trabajo.</p>
+  <div class="cases" id="cases"></div>
+</div></section>
+
+<style>
+.alt{background:var(--mist)}
+.steps{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0}
+.steps li{padding:16px 16px 0 0;border-top:3px solid var(--green)}
+.steps b{display:block;font-family:"Space Grotesk",sans-serif;font-size:18px;margin-bottom:6px}
+@media(max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 18px}}
+@media(max-width:480px){.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band alt" id="metodo"><div class="wrap">
+  <h2>Método: legal, trazable y entendible para quien lo recibe</h2>
+  <ol class="steps">
+    <li><b>Alcance</b>Acuerdo firmado: qué se investiga, qué no y cómo se borran los datos al terminar.</li>
+    <li><b>Recolección pasiva</b>Fuentes abiertas, sin tocar los sistemas del objetivo.</li>
+    <li><b>Custodia</b>Cada evidencia con captura, fecha y hash SHA-256.</li>
+    <li><b>Análisis</b>MITRE ATT&amp;CK, Modelo Diamante, ACH y teoría criminológica.</li>
+    <li><b>Informe</b>Hallazgos priorizados y un plan de acción que entiende alguien sin perfil técnico.</li>
+  </ol>
+</div></section>
+
+<style>
+.teach{display:grid;grid-template-columns:repeat(auto-fit,minmax(16em,1fr));gap:0 28px;margin-top:22px}
+.teach div{padding:16px 0;border-top:1px solid var(--rule)}
+.teach h3{font-size:18px;margin-bottom:6px}
+</style>
+<section class="band" id="docencia"><div class="wrap">
+  <h2>Docencia y divulgación: explicar lo que investigo</h2>
+  <div class="teach" id="teach"></div>
+</div></section>
+
+<style>
+.tools dt{font-weight:600;margin-top:14px}
+.tools dd{margin:2px 0 0;color:var(--mute)}
+.edu{list-style:none;padding:0;margin:14px 0 0}
+.edu li{padding:10px 0;border-bottom:1px solid var(--rule)}
+.edu span{display:block;font-size:14px;color:var(--mute)}
+</style>
+<section class="band alt" id="herramientas"><div class="wrap two">
+  <div>
+    <h2>Herramientas</h2>
+    <dl class="tools">
+      <dt>OSINT</dt><dd>Maltego, theHarvester, Maigret, GHunt, Amass, WHOIS, Intelligence X</dd>
+      <dt>CTI</dt><dd>MITRE ATT&amp;CK Navigator, Modelo Diamante, Pirámide del Dolor, ACH (matriz de Heuer), OTX</dd>
+      <dt>SOCMINT y GEOINT</dt><dd>Geolocalización de imágenes, análisis de cuentas coordinadas, verificación de contenido generado con IA</dd>
+      <dt>Entorno</dt><dd>Kali Linux en máquina virtual, terminal, hashes SHA-256</dd>
+      <dt>En curso</dt><dd>Ruta SOC Level 1 de TryHackMe · curso de OSINT de Gisela Pérez de Acha (desde enero de 2027)</dd>
+    </dl>
+  </div>
+  <div>
+    <h2>Formación</h2>
+    <ul class="edu">
+      <li>Ruta OSINT/CTI<span>Escuela de Ciberseguridad Profesional (EPC) · 2026</span></li>
+      <li>Experto Universitario en Criminología Corporativa<span>Universidad Isabel I · 2020</span></li>
+      <li>Postgrado en Agente de Igualdad de Oportunidades<span>Universidad de La Rioja · 2020</span></li>
+      <li>Máster en Intervención Criminológica y Victimológica<span>Universidad Miguel Hernández · 2017</span></li>
+      <li>Grado en Criminología<span>Universidad de Alicante · 2015</span></li>
+    </ul>
+  </div>
+</div></section>
+
+<style>
+footer{background:var(--ink);color:var(--bg)}
+footer .two{align-items:end}
+footer .btn{border-color:var(--bg)}
+footer .btn.main{background:var(--bg);color:var(--ink)}
+</style>
+<footer class="band" id="contacto"><div class="wrap two">
+  <div>
+    <h2>¿Hablamos?</h2>
+    <p class="lead">Busco mi primer puesto como analista OSINT, CTI o SOC junior, y estoy abierto a colaborar en auditorías OSINT. Escríbeme por LinkedIn o por correo.</p>
+  </div>
+  <div class="contact">
+    <a class="btn main" href="https://www.linkedin.com/in/v%C3%ADctor-botella-mart%C3%ADnez-92b394104">LinkedIn</a>
+    <a class="btn" href="mailto:victorbotella89@gmail.com">victorbotella89@gmail.com</a>
+  </div>
+</div></footer>
+
+<script>
+{
+const cases=[
+ {feat:1,t:"Auditoría OSINT a una clínica dental",m:"Proyecto final EPC · empresa real · equipo de 6 · 2026",
+  ctx:"Auditoría de ciberseguridad a una pyme sanitaria que trata datos de salud y de menores (RGPD art. 9). Me encargué de una de las cuatro partes de OSINT del equipo.",
+  did:["Análisis de web, dominio, correo y formularios expuestos","Alcance limitado a la organización: sin investigar a pacientes ni a personas","Integración con las partes de GRC y técnica en un único informe"],
+  res:"Defensa oral superada ante tribunal y carta de recomendación del cliente para todo el equipo.",
+  tags:["OSINT corporativo","RGPD","Informe a cliente"]},
+ {feat:1,t:"Auditoría de ciberseguridad a una óptica de barrio",m:"Proyecto individual EPC · comercio real · 2026",
+  ctx:"Auditoría OSINT a un pequeño comercio, de principio a fin y en solitario: desde proponer la colaboración hasta entregar el informe a la propietaria.",
+  did:["Acuerdo de colaboración redactado por mí y firmado con el negocio: alcance, confidencialidad y borrado de datos","Análisis de la exposición pública del negocio con fuentes abiertas","Informe corto para alguien sin perfil técnico: lo que ya hacen bien y tres mejoras priorizadas, con guía de implementación"],
+  res:"La propietaria autorizó por escrito el uso de una versión anonimizada del informe.",
+  tags:["Pymes","Plan de acción","Cliente no técnico"]},
+ {t:"Huella digital de particulares",m:"3 clientes reales con consentimiento · 2026",
+  did:["Qué se puede saber de una persona solo con fuentes abiertas","Informe de huella digital y plan de acción para cada cliente"],
+  tags:["OSINT de personas","Privacidad"]},
+ {t:"Phishing recibido en un hotel",m:"Caso propio · publicado en LinkedIn",
+  did:["Análisis OSINT de un correo de phishing real dirigido a la recepción","Explicado paso a paso en un carrusel para un público no técnico"],
+  tags:["Phishing","Divulgación"]},
+ {t:"Threat Profile de LockBit 3.0",m:"Cyber Threat Intelligence",
+  did:["9 técnicas mapeadas en MITRE ATT&CK Navigator","22 IoC clasificados en la Pirámide del Dolor","Infraestructura con WHOIS y fuentes de dark web (Ransomwatch, Intelligence X)"],
+  tags:["CTI","Ransomware","ATT&CK"]},
+ {t:"Perfil criminológico del grupo Conti",m:"A partir de Conti Leaks 2022",g:"9,6/10",
+  did:["Teoría criminológica aplicada a un grupo de ransomware","Tipología de errores OPSEC y registro de hipótesis"],
+  tags:["Criminología","CTI"]},
+ {t:"Informe CTI de una campaña de phishing",m:"Campaña simulada contra una aseguradora",g:"8,9/10",
+  did:["Análisis de hipótesis en competencia (ACH)","Atribución y recomendaciones"],
+  tags:["CTI","Phishing"]},
+ {t:"Superficie de ataque de GitLab",m:"Programa público de bug bounty",
+  did:["Flujo OSINT pasivo con 7 herramientas","13 hallazgos con cadena de custodia SHA-256"],
+  tags:["Recon pasivo","Amass"]},
+ {t:"SOCMINT y GEOINT en desinformación",m:"Campaña simulada",g:"8,4/10",
+  did:["Geolocalización de imágenes","Verificación de documentos generados con IA","Detección de cuentas amplificadoras coordinadas"],
+  tags:["SOCMINT","GEOINT"]},
+ {t:"Dossier de identidad digital",m:"Identidad ficticia",
+  did:["Investigación con theHarvester, Maigret y GHunt","Grafo de relaciones en Maltego y cadena de hashes"],
+  tags:["OSINT de personas","Maltego"]}
+];
+const teach=[
+ {t:"Masterclass en la EPC",m:"Diciembre de 2026",d:"Junto a una compañera, para alumnos de otras ediciones: cómo planteé las auditorías a negocios reales y el contacto con profesionales del sector."},
+ {t:"Tutor de alumnos",m:"EPC · 2026",d:"Acompaño a tres alumnos en sus auditorías de huella digital y resuelvo sus dudas de método."},
+ {t:"Formador independiente",m:"Desde 2018",d:"Prevención de la delincuencia y uso seguro de redes para empresas y entidades, incluida la campaña «No em toques el WhatsApp» en la Comunitat Valenciana."},
+ {t:"Divulgación en LinkedIn",m:"Desde octubre de 2026",d:"Casos OSINT explicados para todos los públicos: cómo piensa el atacante y qué puede hacer cada persona o empresa para protegerse."}
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const li=a=>"<ul>"+a.map(x=>"<li>"+esc(x)+"</li>").join("")+"</ul>";
+const tg=a=>'<div class="tags">'+a.map(x=>"<span>"+esc(x)+"</span>").join("")+"</div>";
+document.getElementById("cases").innerHTML=cases.map(c=>c.feat?
+ '<article class="case feat"><div class="col"><p class="meta">'+esc(c.m)+'</p><h3>'+esc(c.t)+'</h3><p>'+esc(c.ctx)+'</p>'+tg(c.tags)+'</div><div class="col">'+li(c.did)+'<p><b>Resultado:</b> '+esc(c.res)+'</p></div></article>'
+ :'<article class="case"><p class="meta">'+esc(c.m)+(c.g?' · <span class="grade">Nota '+esc(c.g)+'</span>':'')+'</p><h3>'+esc(c.t)+'</h3>'+li(c.did)+tg(c.tags)+'</article>').join("");
+document.getElementById("teach").innerHTML=teach.map(x=>'<div><p class="meta">'+esc(x.m)+'</p><h3>'+esc(x.t)+'</h3><p>'+esc(x.d)+'</p></div>').join("");
+
+const s=document.getElementById("g");
+const full=["Correo de phishing","Dominio y DNS","Huella digital","Redes sociales","Geolocalización","IoC","MITRE ATT&CK","Perfil del atacante"];
+const short=["Phishing","Dominio","Huella","Redes","GEOINT","IoC","ATT&CK","Perfil"];
+const links=[[0,1],[1,5],[5,6],[6,7],[7,0],[2,3],[3,4]];
+const draw=()=>{
+ const W=s.clientWidth,H=s.clientHeight;if(!W||!H)return;
+ const narrow=W<520,lab=narrow?short:full,fs=narrow?13:15;
+ const wOf=t=>t.length*fs*.6+28,hh=fs+18;
+ const maxW=Math.max(...lab.map(wOf));
+ const cx=W/2,cy=H/2,rx=Math.max(60,W/2-maxW/2-8),ry=H/2-hh/2-8;
+ const pts=lab.map((t,i)=>{const a=-Math.PI/2+i*2*Math.PI/lab.length;return{x:cx+rx*Math.cos(a),y:cy+ry*Math.sin(a),t}});
+ const ctr=narrow?"Víctor":"Víctor · OSINT + Criminología",cw=ctr.length*(fs+1)*.6+36;
+ let o="";
+ links.forEach(([a,b])=>{o+=`<line x1="${pts[a].x}" y1="${pts[a].y}" x2="${pts[b].x}" y2="${pts[b].y}" stroke="#fff" stroke-opacity=".3" stroke-width="1.5" stroke-dasharray="4 5"/>`});
+ pts.forEach((p,i)=>{o+=`<line x1="${cx}" y1="${cy}" x2="${p.x}" y2="${p.y}" stroke="#fff" stroke-opacity=".75" stroke-width="2"/>`;
+  o+=`<circle cx="${(cx+p.x)/2}" cy="${(cy+p.y)/2}" r="3.5" fill="#fff" style="animation:pulse 3s ${i*.35}s infinite"/>`});
+ pts.forEach(p=>{const w=wOf(p.t);o+=`<rect x="${p.x-w/2}" y="${p.y-hh/2}" width="${w}" height="${hh}" rx="${hh/2}" fill="#fff"/><text x="${p.x}" y="${p.y}" fill="#0b3d2c" font-size="${fs}" font-weight="600" text-anchor="middle" dominant-baseline="central" font-family="Inter,sans-serif">${esc(p.t)}</text>`});
+ o+=`<rect x="${cx-cw/2}" y="${cy-hh/2-6}" width="${cw}" height="${hh+12}" rx="${(hh+12)/2}" fill="#0b0b10"/><text x="${cx}" y="${cy}" fill="#fff" font-size="${fs+1}" font-weight="700" text-anchor="middle" dominant-baseline="central" font-family="Space Grotesk,sans-serif">${esc(ctr)}</text>`;
+ s.innerHTML=o;
+};
+const ro=new ResizeObserver(draw);ro.observe(s);
+}
+</script>
+</body>
+</html>
