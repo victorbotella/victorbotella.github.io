@@ -82,7 +82,7 @@ nav a:hover{color:var(--ink)}
     <div><strong>2</strong><span>empresas reales auditadas, con acuerdo firmado</span></div>
     <div><strong>3</strong><span>auditorías de huella digital a clientes reales</span></div>
     <div><strong>3</strong><span>alumnos tutorizados en la EPC</span></div>
-    <div><strong>9,6</strong><span>nota en el perfil criminológico de Conti</span></div>
+    <div><strong>9,8</strong><span>nota en la investigación OSINT de una identidad</span></div>
   </div>
 </div></section>
 
@@ -147,7 +147,7 @@ nav a:hover{color:var(--ink)}
   <div>
     <h2>Herramientas</h2>
     <dl class="tools">
-      <dt>OSINT</dt><dd>Maltego, theHarvester, Maigret, GHunt, Amass, WHOIS, Intelligence X</dd>
+      <dt>OSINT</dt><dd>Maltego, theHarvester, Maigret, GHunt, Shodan, crt.sh, dig, WHOIS, ExifTool, Intelligence X</dd>
       <dt>CTI</dt><dd>MITRE ATT&amp;CK Navigator, Modelo Diamante, Pirámide del Dolor, ACH (matriz de Heuer), OTX</dd>
       <dt>SOCMINT y GEOINT</dt><dd>Geolocalización de imágenes, análisis de cuentas coordinadas, verificación de contenido generado con IA</dd>
       <dt>Entorno</dt><dd>Kali Linux en máquina virtual, terminal, hashes SHA-256</dd>
@@ -203,7 +203,7 @@ const cases=[
   did:["Análisis OSINT de un correo de phishing real dirigido a la recepción","Explicado paso a paso en un carrusel para un público no técnico"],
   tags:["Phishing","Divulgación"]},
  {t:"Threat Profile de LockBit 3.0",m:"Cyber Threat Intelligence",
-  did:["9 técnicas mapeadas en MITRE ATT&CK Navigator","22 IoC clasificados en la Pirámide del Dolor","Infraestructura con WHOIS y fuentes de dark web (Ransomwatch, Intelligence X)"],
+  did:["13 técnicas mapeadas en MITRE ATT&CK Navigator","14 IoC clasificados en la Pirámide del Dolor","Infraestructura con WHOIS y fuentes de dark web (Ransomwatch, Intelligence X)"],
   tags:["CTI","Ransomware","ATT&CK"]},
  {t:"Perfil criminológico del grupo Conti",m:"A partir de Conti Leaks 2022",g:"9,6/10",
   did:["Teoría criminológica aplicada a un grupo de ransomware","Tipología de errores OPSEC y registro de hipótesis"],
@@ -211,13 +211,13 @@ const cases=[
  {t:"Informe CTI de una campaña de phishing",m:"Campaña simulada contra una aseguradora",g:"8,9/10",
   did:["Análisis de hipótesis en competencia (ACH)","Atribución y recomendaciones"],
   tags:["CTI","Phishing"]},
- {t:"Superficie de ataque de GitLab",m:"Programa público de bug bounty",
-  did:["Flujo OSINT pasivo con 7 herramientas","13 hallazgos con cadena de custodia SHA-256"],
-  tags:["Recon pasivo","Amass"]},
+ {t:"Superficie de ataque de GitLab",m:"Programa público de bug bounty",g:"8,9/10",
+  did:["Reconocimiento pasivo con 8 herramientas: WHOIS, dig, crt.sh, Shodan, Wappalyzer, BuiltWith, ExifTool y Google Dorking","Hallazgos priorizados por riesgo, con evidencia y recomendación"],
+  tags:["Recon pasivo","Shodan","crt.sh"]},
  {t:"SOCMINT y GEOINT en desinformación",m:"Campaña simulada",g:"8,4/10",
   did:["Geolocalización de imágenes","Verificación de documentos generados con IA","Detección de cuentas amplificadoras coordinadas"],
   tags:["SOCMINT","GEOINT"]},
- {t:"Dossier de identidad digital",m:"Identidad ficticia",
+ {t:"Dossier de identidad digital",m:"Identidad ficticia",g:"9,8/10",
   did:["Investigación con theHarvester, Maigret y GHunt","Grafo de relaciones en Maltego y cadena de hashes"],
   tags:["OSINT de personas","Maltego"]}
 ];
